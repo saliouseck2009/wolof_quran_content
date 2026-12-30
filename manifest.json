@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "genere_le": "2026-12-22T09:53:51",
+ "genere_le": "2026-12-30T12:44:46",
  "app_version_min": "1.0.0",
  "retraits": [
   "nuh-N09-v2",
@@ -12,56 +12,56 @@
  "packs": [
   {
    "id": "regles",
-   "version": "8dc285aee1d5",
-   "fichier": "packs/regles-8dc285aee1d5.json.gz",
-   "sha256_json": "8dc285aee1d5d1e5683b4c10cd459964eed87ad9f1dcdaff2811b1973513f40f",
-   "octets_gz": 763,
-   "octets_json": 1638,
+   "version": "c6cc98d8c3a3",
+   "fichier": "packs/regles-c6cc98d8c3a3.json.gz",
+   "sha256_json": "c6cc98d8c3a379b25a8d388a7399c736c0b0f1ebc5c83762b5d30089e391c619",
+   "octets_gz": 841,
+   "octets_json": 1879,
    "requis_des_vague": 0
   },
   {
    "id": "textes",
-   "version": "f52f1ba46c36",
-   "fichier": "packs/textes-f52f1ba46c36.json.gz",
-   "sha256_json": "f52f1ba46c36f1d5070b78d24a13c77f7e8970012fe72577989f3bc3b80f1bd8",
-   "octets_gz": 11732,
-   "octets_json": 37374,
+   "version": "945cfb3f11bb",
+   "fichier": "packs/textes-945cfb3f11bb.json.gz",
+   "sha256_json": "945cfb3f11bbdcb26f32e67ce78d5de83f019683a99008624185a9a5c32662c5",
+   "octets_gz": 26215,
+   "octets_json": 89376,
    "requis_des_vague": 0
   },
   {
    "id": "recits",
-   "version": "bd00045e42f0",
-   "fichier": "packs/recits-bd00045e42f0.json.gz",
-   "sha256_json": "bd00045e42f0366e37c4d50f19bd8c19f538e1dabe9788ddd9fe8819025226dc",
-   "octets_gz": 62630,
-   "octets_json": 275381,
+   "version": "d4fd2ff18a16",
+   "fichier": "packs/recits-d4fd2ff18a16.json.gz",
+   "sha256_json": "d4fd2ff18a16d349668e49c95dc8c6253b67d9cf6e1234c0c9e97bafd102e218",
+   "octets_gz": 93029,
+   "octets_json": 363100,
    "requis_des_vague": 1
   },
   {
    "id": "sourates",
-   "version": "68c3312622e9",
-   "fichier": "packs/sourates-68c3312622e9.json.gz",
-   "sha256_json": "68c3312622e9758dc58e8ff2aeb40e6149dfd107f5f1b180be78c22656a55f86",
-   "octets_gz": 14175,
-   "octets_json": 162141,
+   "version": "c613fc6b3b16",
+   "fichier": "packs/sourates-c613fc6b3b16.json.gz",
+   "sha256_json": "c613fc6b3b1687967f86bca9477850cb0cd597ad731922b8cd99ddeffc9880d7",
+   "octets_gz": 21268,
+   "octets_json": 219187,
    "requis_des_vague": 1
   },
   {
    "id": "epreuve",
-   "version": "cfd7ddfac906",
-   "fichier": "packs/epreuve-cfd7ddfac906.json.gz",
-   "sha256_json": "cfd7ddfac9065c339513eef82f7f71e23a683c848fe3c37fb50dcc4425b45fd4",
-   "octets_gz": 423284,
-   "octets_json": 1840295,
+   "version": "124cf527d2ea",
+   "fichier": "packs/epreuve-124cf527d2ea.json.gz",
+   "sha256_json": "124cf527d2ea34210a17b12a8f2383d41adb1a65ad0170edf3a3982e917626b7",
+   "octets_gz": 458849,
+   "octets_json": 1949757,
    "requis_des_vague": 1
   },
   {
    "id": "devine",
-   "version": "955faec3f32a",
-   "fichier": "packs/devine-955faec3f32a.json.gz",
-   "sha256_json": "955faec3f32a4050d2988997046e00cb5d875fa97b4180d31d43f5e9f604b0b1",
-   "octets_gz": 11717,
-   "octets_json": 52153,
+   "version": "3aca78329826",
+   "fichier": "packs/devine-3aca78329826.json.gz",
+   "sha256_json": "3aca783298261a34612641080e24c0d19b6cb3ef6c850893cbf03c4a0112bd78",
+   "octets_gz": 20233,
+   "octets_json": 79526,
    "requis_des_vague": 2
   },
   {
@@ -84,22 +84,22 @@
   },
   {
    "id": "invocations",
-   "version": "0dcc3e30d5aa",
-   "fichier": "packs/invocations-0dcc3e30d5aa.json.gz",
-   "sha256_json": "0dcc3e30d5aaff81b1ade41c8ae6e60af0e600c8a156127cdad4047c0ea529f5",
-   "octets_gz": 26759,
-   "octets_json": 119559,
+   "version": "28330c59360b",
+   "fichier": "packs/invocations-28330c59360b.json.gz",
+   "sha256_json": "28330c59360b2667fb03f3c0337e373a16a86d39f5ebb6ff097ec78189d604a7",
+   "octets_gz": 26763,
+   "octets_json": 119552,
    "requis_des_vague": 0
   },
   {
    "id": "audio",
-   "version": "613e046a655d",
-   "fichier": "packs/audio-613e046a655d.json.gz",
-   "sha256_json": "613e046a655d838ffa3a08aaf280b600dc71440b75aa1150d4ff78bf620f3e25",
-   "octets_gz": 46870,
-   "octets_json": 147844,
+   "version": "4bf236433609",
+   "fichier": "packs/audio-4bf236433609.json.gz",
+   "sha256_json": "4bf236433609a7082ca5ace5bc2bfcdce9ed1b5c672afeac2e0a1d15354932fd",
+   "octets_gz": 50376,
+   "octets_json": 144950,
    "requis_des_vague": 2
   }
  ],
- "version_contenu": "20261222-1de59332"
+ "version_contenu": "20261230-086ab6f5"
 }
